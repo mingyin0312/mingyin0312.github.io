@@ -50,7 +50,7 @@ My research focuses on understanding the foundations of sequential decision-maki
 <!---In my spare time, I enjoy doing sports (mostly basketball and soccer), traveling, and hiking with friends and family. Besides, I like listening to classical music and playing piano slightly. 
 -->
 
-Always excited to exchange ideas at the frontier of AI :)
+**For prospective PhD students, contact me at <span style="color: var(--global-theme-color)">myin81@gatech.edu</span>.**
 
 
 
