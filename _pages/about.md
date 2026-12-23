@@ -7,11 +7,14 @@ profile:
   align: right
   image: prof_real.jpeg
   image_circular: true # crops the image to make it circular
-  address: >
+  more_info: >
     <p></p>
     <p> mingyin0312 at gmail dot com </p>
 
-news: true  # includes a list of news items
+announcements:
+    enabled: true
+    scrollable: false
+    limit: 100
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true  # includes social icons at the bottom of the page
 ---
