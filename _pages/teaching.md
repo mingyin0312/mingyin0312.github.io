@@ -4,6 +4,7 @@ permalink: /teaching/
 title: Talks  
 description: Events in reversed chronological order.
 nav: true
+nav_order: 4
 ---
 
 

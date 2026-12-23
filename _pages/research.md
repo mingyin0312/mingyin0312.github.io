@@ -4,6 +4,7 @@ permalink: /research/
 title: Research 
 description: This page provides the summary of my current research. Check <a href='https://mingyin0312.github.io/publications/'>Publications</a> page for papers.
 nav: true
+nav_order: 3
 ---
 
 
